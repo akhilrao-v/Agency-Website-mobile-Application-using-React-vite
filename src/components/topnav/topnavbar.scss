@@ -1,0 +1,129 @@
+.top-nav-bar {
+    // padding: 15px 25px;
+    // z-index: 10;
+    height: 25px;
+    position: relative;
+    --brand-color: #11998e;
+
+    .brand {
+      font-weight: 900;
+    }
+
+    .menu-icon {
+      font-size: 26px;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .mobile-toggle {
+      outline: none;
+      border: none;
+      background-color: transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+      position: relative;
+      z-index: 1001; // above overlay and menu
+      &:active { transform: scale(0.96); }
+    }
+
+    .desktop-nav {
+      display: none;
+      gap: 16px;
+      a.nav-link {
+        font-weight: 500;
+        color: #222;
+        padding: 8px 12px;
+        border-radius: 8px;
+        transition: color 0.2s ease, background 0.3s ease, transform 0.15s ease;
+        &:hover,
+        &:focus-visible {
+          background: #38ef7d;
+          background: linear-gradient(45deg, #11998e, #38ef7d);
+          color: #fff;
+          cursor: pointer;
+        }
+        &:active,
+        &.active,
+        &[aria-current="page"] {
+          background: #38ef7d;
+          background: linear-gradient(45deg, #11998e, #38ef7d);
+          color: #fff;
+          cursor: pointer;
+        }
+      }
+    }
+
+    .nav-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      z-index: 998; // below menu and toggle
+    }
+    .nav-overlay.show { opacity: 1; pointer-events: auto; }
+
+    .side-menu {
+      position: fixed;
+      right: -320px;
+      top: 0;
+      height: 100vh;
+      width: 300px;
+      background: #ffffff;
+      box-shadow: -2px 0 16px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      padding: 72px 24px 24px 24px;
+      transition: right 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 999; // above overlay, below toggle
+
+      .menu-items {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      a.nav-link {
+        font-size: 18px;
+        padding: 12px 8px;
+        border-radius: 10px;
+        color: #111;
+        display: inline-flex;
+        align-content: center;
+        justify-content: center;
+        transition: color 0.2s ease, background 0.3s ease, transform 0.15s ease;
+        &:hover,
+        &:focus-visible {
+          background: #38ef7d;
+          background: linear-gradient(45deg, #11998e, #38ef7d);
+          color: #ffffff;
+          cursor: pointer;
+        }
+        &:active,
+        &.active,
+        &[aria-current="page"] {
+          background: #38ef7d;
+          background: linear-gradient(45deg, #11998e,#38ef7d);
+          color: #ffffff;
+          cursor: pointer;
+          transform: scale(0.98);
+        }
+      }
+    }
+    .side-menu.active-nav { right: 0; }
+  }
+
+  // Responsive
+  @media (min-width: 992px) {
+    .top-nav-bar {
+      .mobile-toggle { display: none; }
+      .nav-overlay { display: none; }
+      .side-menu { display: none; }
+      .desktop-nav { display: flex; }
+    }
+  }
+  

@@ -1,0 +1,36 @@
+.work-card{
+    img{
+        width: 100% ;
+    }
+}
+.our-achivements{
+    background-color: #f3f8f0;
+}
+.achievement-item{
+    .item-text{
+        h5{
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0;
+        }
+    }
+}
+@media (max-width: 768px) {
+    .achievement-item{
+        display: flex;
+        flex-direction: column;
+        margin: 10px;
+        margin-bottom: 25px;
+        .item-text{
+            display: flex;
+            flex-direction: column;
+            justify-items: center;
+            align-items: center;
+            margin: 10px;
+            
+        }
+       
+        }
+    }
+
+    

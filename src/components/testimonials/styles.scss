@@ -1,0 +1,17 @@
+
+.container{
+   margin: 25px;
+}
+.testimonial-card{
+ img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+ }
+}
+@media (max-width: 768px){
+   .testimonial-card{
+      justify-items: center;
+      margin-bottom: 20px;
+   }
+}
