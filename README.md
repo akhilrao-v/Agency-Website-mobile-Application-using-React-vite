@@ -1,4 +1,11 @@
 # React + Vite
+For preview, use the link below:
+agency-website-mobile-app.vercel.app
+
+npm install
+npm run dev
+
+
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
