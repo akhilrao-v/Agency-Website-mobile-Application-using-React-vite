@@ -5,11 +5,10 @@ import AboutPage from './pages/aboutpage/about'
 import TopNavBar from './components/topnav/topnavbar'
 import ServicePage from './pages/services/servicepage/servicepage'
 import OurWorkSection from './pages/our-work/index'
-import ContactUs from './pages/Contact Us/contact'
+import ContactUs from './pages/Contact Us/contact.jsx'
 function App() {
   return (
     <BrowserRouter>
-      {/* <Navbar /> */}
       <TopNavBar/>
       <Routes>
         <Route path="/" element={<HomePage />} />

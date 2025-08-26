@@ -9,28 +9,28 @@ import { PiPhoneCallFill } from "react-icons/pi";
 function Footer() {
   return (
     <div>
-    <div class="content d-flex align-items-center bg-light">
+    <div className="content d-flex align-items-center bg-light">
       {/* <h2 class="text-center">Footer 1</h2> */}
     </div>
     
-    <footer class="footer-20192">
-      <div class="site-section">
-        <div class="container">
+    <footer className="footer-20192">
+      <div className="site-section">
+        <div className="container">
 
-          <div class="cta d-block d-md-flex align-items-center gap-5 px-5">
+          <div className="cta d-block d-md-flex align-items-center gap-5 px-5">
             <div>
-              <h2 class="mb-0">Ready for a next project?</h2>
-              <h3 class="text-dark">Let's get started!</h3>
+              <h2 className="mb-0">Ready for a next project?</h2>
+              <h3 className="text-dark">Let's get started!</h3>
             </div>
-            <div class="ms-auto">
-              <a href="#" class="button-contact">Contact us</a>
+            <div className="ms-auto">
+              <a href="#" className="button-contact">Contact us</a>
             </div>
           </div>
-          <div class="row">
+          <div className="row">
 
-            <div class="col-sm">
-              <a href="#" class="footer-logo">Company.</a>
-              <p class="copyright">
+            <div className="col-sm">
+              <a href="#" className="footer-logo">Company.</a>
+              <p className="copyright">
                 <small>&copy; 2025</small>
               </p>
             </div>
@@ -41,24 +41,24 @@ function Footer() {
                 <li><a href="#">Supplier</a></li>
               </ul>
             </div> */}
-            <div class="col-sm">
+            <div className="col-sm">
               <h3>Browse</h3>
-              <ul class="list-unstyled links">
+              <ul className="list-unstyled links">
                 <li><a href="#">About us</a></li>
                 <li><a href="#">Our Work</a></li>
                 <li><a href="#">Contact us</a></li>
               </ul>
             </div>
-            <div class="col-sm">
+            <div className="col-sm">
               <h3>Further Information</h3>
-              <ul class="list-unstyled links">
+              <ul className="list-unstyled links">
                 <li><a href="#">Terms &amp; Conditions</a></li>
                 <li><a href="#">Privacy Policy</a></li>
               </ul>
             </div>
-            <div class="col-md-4">
+            <div className="col-md-4">
               <h3>Follow us</h3>
-              <ul class="list-unstyled social mt-3 ">
+              <ul className="list-unstyled social mt-3 ">
                 <li><a href="#"><span><GrFacebookOption /></span></a></li>
                 <li><a href="#"><span><IoIosMail /></span></a></li>
                 <li><a href="#"><span><RiInstagramFill /></span></a></li>
